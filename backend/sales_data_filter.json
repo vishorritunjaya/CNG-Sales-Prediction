@@ -1,0 +1,7 @@
+{
+  "filter": {
+    "start_date": "day after last fetched entry or 2025-01-01",
+    "end_date": "last day of current month"
+    
+  }
+}
