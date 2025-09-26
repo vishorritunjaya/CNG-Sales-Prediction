@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.ipynb_checkpoints/
+
+# Virtual environments
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+
+# Machine Learning Models
+*.keras
+*.pkl
+*.h5
+*.model
+models/
+rmodels/
+
+# Data files
+*.csv
+*.xlsx
+*.json
+
+# Node modules
+node_modules/
+.angular/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Salesforce
+.sfdx/
+
+# Large files
+*.dll
+*.pyd
